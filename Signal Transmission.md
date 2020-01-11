@@ -1,13 +1,15 @@
 Redstone Control uses its own Redstone system for transmitting signals between devices that is not based on placing blocks side by side.
 
-Instead blocks have connector ports in different places on their surface. They come in the form of a big colored dot in the middle, surrounded by four green or blue small dots and display a description when looking at them.
-Generally the center color indicates the type: **red = Signal**, **yellow = Energy**, **cyan = Block Reference** and the surrounding color the direction: **green = master/output**, **blue = slave/input**.
+Instead blocks have connector ports in different places on their surface that display a description when looking at them:
+- ![](port/signal.png)**Signal** output / input ports
+- ![](port/energy.png)**Energy** user / provider ports
+- ![](port/blockRef.png)**Block Reference** provider / user ports
 
 Signals are transmitted as **signed 32-bit integers** so they support a range of **-2.147.483.648 to 2.147.483.647**.  
 By the way, vanilla Redstone uses the same numeric type and therefore theoretically supports the same value range, it's just that vanilla and most mods don't offer anything to produce values outside the range 0...15 which is also what Redstone dust lines are limited to. However, there is no such limit for face to face transmission between adjacent blocks and many modded redstone cables may also (unintentionally) support more than strength 15.
 
 ## Signal Plugs
-There are currently three types of plugs that can be directly inserted into **signal ports** by right-clicking the port with the plug item in hand:
+There are currently three types of plugs that can be directly inserted into ![](port/signal.png)**signal ports** by right-clicking the port with the plug item in hand:
 
 - ![](item/lamp.png)**Signal Status Lamp** gives a visual indication of the signal emitted from the port and displays the exact value in the hovering text. This is very useful for troubleshooting circuitry.
 - ![](item/constant.png)**Constant Plug** sends a constant value into the input port. The value is configured by right-clicking the item in hand before insertion.

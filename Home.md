@@ -3,7 +3,7 @@ Welcome to the RedstoneControl wiki!
 ## Content
 
 - Mechanics
-    - [Signal Transmission](Signal Transmission.md)
+    - [Signal Transmission](Signal-Transmission)
     - [Signal Timing](Signal-Timing)
     - [Block References](Block-References)
     - [Energy](Energy)
