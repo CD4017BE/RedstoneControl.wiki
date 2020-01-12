@@ -22,8 +22,9 @@ It has 4 **Energy Buffer ports** on its back side that provide access to the ene
 - ![](item/item_translocator.png)**controlled Item Translocator**: Consumes `100 charge per operation + 6.25 charge per item transferred` (400 per stack).
 - ![](item/fluid_translocator.png)**controlled Fluid Translocator**: Consumes `100 charge per operation + 0.5 charge per mB fluid transferred` (500 per bucket).
 - ![](item/breaker.png)**controlled Block Breaker**: Consumes `(2000 charge per operation + 4000 charge * block hardness) * (1 + 8 / ticks since last op)`. The last term describes a speed penalty that makes power consumption rise with speed squared during fast operation instead of linearly:  
-For example, mining a stone block **every tick** consumes `(2000 + 4000 * 1.5) * (1 + 8 / 1) = 8000 * 9 = 72000 charge/t` (720 RF/t), whereas one stone block **every second**(= 20 t) consumes `8000 \* (1 + 8 / 20) = 11200 charge/s = 560 charge/t` (5.6 RF/t) being about 6.4 times as efficient.
-- ![](item/placer.png)**controlled Item User**: Consumes `1000 charge per operation \* (1 + 8 / ticks since last op)`.  
+For example, mining a stone block **every tick** consumes `(2000 + 4000 * 1.5) * (1 + 8 / 1) = 8000 * 9 = 72000 charge/t` (720 RF/t), whereas one stone block **every second**(= 20 t) consumes `8000 * (1 + 8 / 20) = 11200 charge/s = 560 charge/t` (5.6 RF/t) being about 6.4 times as efficient.
+- ![](item/placer.png)**controlled Item User**: Consumes `1000 charge per operation * (1 + 8 / ticks since last op)`.  
 Again similar to above one operation **per tick** consumes `9000 charge/t` (90 RF/t) whereas one operation **per second** consumes `1400 charge/s = 70 charge/t` (0.7 RF/t).
 
 Note: all values listed assume default configuration settings.
+If you are running a mod-pack with high energy abundance (extremely powerful reactors or Immersive Engineering / Mekanism) you might want to reduce the energy conversion factor from RF to RC-charge. To better balance the use of **controlled Block Breaker**s as quarry you can also change its speed penalty factor.
