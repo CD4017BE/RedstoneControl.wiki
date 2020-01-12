@@ -17,7 +17,8 @@ To avoid this issue and ensure reliable tick precise timing and signal latencies
 Generally you can expect all vanilla blocks and devices from other mods to update during world tick (which is the red area in the timing diagram) whereas in this mod depending on the device, operations may be performed either during world tick (typically things involving resource transfer and other block interaction) or during post-tick (all pure signal processing components). For details see the device descriptions or the following tables.
 
 # Timing tables
-Summary of signal transmission latencies
+Summary of signal transmission latencies:
+
 | Transmission | Latency |
 | ------------ | ------- |
 | W -> W | ? |
@@ -27,6 +28,7 @@ Summary of signal transmission latencies
 | -> I -> | 0 t |
 
 List of devices with their update phase: W = world-tick, P = post-tick, I = instant pass-on
+
 | Device | update |
 | ------ | ------ |
 | Redstone Read Socket | P |
