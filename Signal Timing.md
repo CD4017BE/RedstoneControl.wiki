@@ -29,33 +29,33 @@ Summary of signal transmission latencies:
 
 List of devices with their update phase: W = world-tick, P = post-tick, I = instant pass-on
 
-| Device | update |
-| ------ | :----: |
-| ![](item/block_selector.png)3D Block Selector | P |
-| ![](item/analog_comb.png)Analog Signal Combiner | P |
-| ![](item/arithmetic_comb.png) Arithmetic Signal Combiner | P |
-| ![](item/bin_pack.png)Binary Signal Packer | P |
-| ![](item/bin_unpack.png)Binary Signal Unpacker | I |
-| ![](item/splitter_b.png)Block Reference Splitter | I |
-| ![](item/multiplexer.png)Block Reference Multiplexer | P |
-| ![](item/delay_b.png)Block Reference Delay Line | P |
-| ![](item/comparator.png)clocked Comparator | I* |
-| ![](item/item_translocator.png)controlled Item Translocator | W |
-| ![](item/fluid_translocator.png)controlled Fluid Translocator | W |
-| ![](item/breaker.png)controlled Block Breaker | W |
-| ![](item/placer.png)controlled Item User | W |
-| ![](item/counter.png)Counter | I* |
-| ![](item/ram.png)external RAM chip | I* |
-| ![](item/logic_comb.png)Logic Signal Combiner | P |
-| ![](item/oscilloscope.png)Oscilloscope | I |
-| ![](item/power_regulator.png)Power Regulator | I/W |
-| ![](item/processor.png)Redstone Processor | P |
-| ![](item/port_rsi.png)Redstone Read Socket | P |
-| ![](item/port_rso.png)Redstone Write Socket | I |
-| ![](item/splitter.png)Signal Splitter | I |
-| ![](item/xor.png)XOR-Gate | P |
-| ![](item/delay.png)Signal Delay Line | P |
-| ![](item/io_controller.png)Signal IO Controller | P |
-| ![](item/offset.png)Signal Offset | I |
-| ![](item/scale.png)Signal Scaler | I |
-| ![](item/trigger.png)Signal Threshold Latch | I |
+|     | Device | update |
+| :-: | ------ | :----: |
+| ![](item/block_selector.png) | 3D Block Selector | P |
+| ![](item/analog_comb.png) | Analog Signal Combiner | P |
+| ![](item/arithmetic_comb.png) | Arithmetic Signal Combiner | P |
+| ![](item/bin_pack.png) | Binary Signal Packer | P |
+| ![](item/bin_unpack.png) | Binary Signal Unpacker | I |
+| ![](item/splitter_b.png) | Block Reference Splitter | I |
+| ![](item/multiplexer.png) | Block Reference Multiplexer | P |
+| ![](item/delay_b.png) | Block Reference Delay Line | P |
+| ![](item/comparator.png) | clocked Comparator | I* |
+| ![](item/item_translocator.png) | controlled Item Translocator | W |
+| ![](item/fluid_translocator.png) | controlled Fluid Translocator | W |
+| ![](item/breaker.png) | controlled Block Breaker | W |
+| ![](item/placer.png) | controlled Item User | W |
+| ![](item/counter.png) | Counter | I* |
+| ![](item/ram.png) | external RAM chip | I* |
+| ![](item/logic_comb.png) | Logic Signal Combiner | P |
+| ![](item/oscilloscope.png) | Oscilloscope | I |
+| ![](item/power_regulator.png) | Power Regulator | I/W |
+| ![](item/processor.png) | Redstone Processor | P |
+| ![](item/port_rsi.png) | Redstone Read Socket | P |
+| ![](item/port_rso.png) | Redstone Write Socket | I |
+| ![](item/splitter.png) | Signal Splitter | I |
+| ![](item/xor.png) | XOR-Gate | P |
+| ![](item/delay.png) | Signal Delay Line | P |
+| ![](item/io_controller.png) | Signal IO Controller | P |
+| ![](item/offset.png) | Signal Offset | I |
+| ![](item/scale.png) | Signal Scaler | I |
+| ![](item/trigger.png) | Signal Threshold Latch | I |
