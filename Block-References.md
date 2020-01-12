@@ -7,7 +7,7 @@ You can think of a **Block Reference** as basically being a signal that describe
 ## Sources
 If you don't connect anything to a **Block Reference input port**, it will point to the **void reference** which devices can't interacted with, so it's not very useful.
 
-The simple way to create a valid **Block Reference** is using a ![](item/port_bri.png)**Block Access Socket**. It is placed on the side of a block like [Redstone Sockets](Signal-Transmission#Conversion-from/to-vanilla Redstone) are and outputs a constant Block Reference pointing to exactly that block accessed from that side.
+The simple way to create a valid **Block Reference** is using a ![](item/port_bri.png)**Block Access Socket**. It is placed on the side of a block like [Redstone Sockets](Signal-Transmission#conversion-fromto-vanilla-redstone) are and outputs a constant Block Reference pointing to exactly that block accessed from that side.
 
 The other highly advanced option is the ![](item/block_selector.png)**3D Block Selector**. It uses three regular numeric input signals to specify the (X, Y, Z) coordinates within a limited region relative to the device to create a **Block Reference** for. Its access side depends on the placement orientation of the device.
 
