@@ -23,6 +23,8 @@ The coordinate value for each axis must be in range **0 <= x < size**, otherwise
 - ![](item/multiplexer.png) **Block Reference Multiplexer**: Chooses one of the 4 incoming **Block Reference**s as output based on a numeric signal. This lets you dynamically switch which block a device is connected to.
 - ![](item/delay_b.png) **Block Reference Delay Line**: Contains 4 tunnels that each delay a **Block Reference** by one tick. Delaying Block References is useful if you have a rapidly changing source (`3D Block Selector` or `Block Reference Multiplexer`) and need to adjust timing between source and consumer device.
 
+Remember that since **Block References** have a limited life-span, you can't stack **Block Reference Multiplexer**s or **Delay Line**s indefinitely or loop a signal inside them. Because after 16 ticks delay it will become the **void reference**.
+
 ## Consumers
 - ![](item/port_bro.png) **Block Mirror Socket**: Mirrors **inventory** and **fluid storage** of the block face the connected **Block Reference** is pointing to. So if a machine for example tries to pull items out of the socket, it will actually extract from the linked block.
 - ![](item/comparator.png) **clocked Comparator**: Reads different properties of the block the connected **Block Reference** is pointing to as numeric value. The property read (stored items/fluid/energy, block hardness, ...) depends on the applied augment, without augment it will just read the vanilla comparator value. So it's basically a universal block sensor.
