@@ -2,8 +2,8 @@ Redstone Control uses its own Redstone system for transmitting signals between d
 
 Instead blocks have connector ports in different places on their surface that display a description when looking at them:
 - ![](port/signal.png)**Signal** output / input ports
-- ![](port/energy.png)**Energy** user / provider ports
-- ![](port/blockRef.png)**Block Reference** provider / user ports
+- ![](port/blockRef.png)**Block Reference** output / input ports
+- ![](port/energy.png)**Energy** user / buffer ports
 
 Signals are transmitted as **signed 32-bit integers** so they support a range of **-2.147.483.648 to 2.147.483.647**.  
 By the way, vanilla Redstone uses the same numeric type and therefore theoretically supports the same value range, it's just that vanilla and most mods don't offer anything to produce values outside the range 0...15 which is also what Redstone dust lines are limited to. However, there is no such limit for face to face transmission between adjacent blocks and many modded redstone cables may also (unintentionally) support more than strength 15.
@@ -16,8 +16,6 @@ There are currently three types of plugs that can be directly inserted into ![](
 - ![](item/clock.png)**Clock Plug** sends an alternating clock signal into the input port. The switch interval is again configured by right-clicking the item in hand before insertion. This can be used for all devices that require a clock signal to operate them continuously at a given speed.
 
 Sneak-right-clicking a port with an empty hand or hitting it (in survival mode) will disconnect it and throw out any inserted component.
-
-
 
 ## Wiring
 ![](item/wire.png)**Signal Wire** can be used connect a signal output port with a signal input port. After right-clicking the first port, the item will show a durability bar indicating how much wire length you have left to connect the second port with another right-click. A single item lasts for a distance of one block so it's a good idea to have a large stack of them at hand.
@@ -32,7 +30,7 @@ This way signals can be transmitted over arbitrarily long distances while their 
 There is also a ![](item/wireless.png)**Wireless Signal Connector** that is used similar to ![](item/wire.png)**Signal Wire** except that it has no wire, no distance limit and can even connect across dimensions.
 
 ## Conversion from/to vanilla Redstone
-To connect blocks that operate with vanilla Redstone, there are the ![](item/port_rsi.png)**Redstone Read Socket** and the ![](item/port_rso.png)**Redstone Write Socket**. Place them against the block face where you want to receive or emit Redstone. For convenience it's also possible to bury it into an existing basic block on the side facing you by placing it against the block whilst having the Socket in **offhand**. In survival mode you need an appropriate tool in **main hand** to harvest the block.
+To connect blocks that operate with vanilla Redstone, there are the ![](item/port_rsi.png)**Redstone Read Socket** and the ![](item/port_rso.png)**Redstone Write Socket**. Place them against the block face where you want to receive or emit Redstone. They can also be [covered](Block-Covers) if needed.
 
 Multiple sockets may be placed sharing the same block space while facing different sides. Different types of sockets may also share the same side.
 
