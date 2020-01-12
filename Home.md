@@ -17,4 +17,4 @@ Welcome to the RedstoneControl wiki!
     - [Item/Fluid Transfer](Translocators)
     - [Automatic Mining/Building](Automation)
 - Mod Integration
-    - [Open Computers](IO-Controller)
+    - [Open Computers](IO-Controller) ![](item/io_controller.png)
