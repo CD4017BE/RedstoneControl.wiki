@@ -6,6 +6,7 @@ You can think of a **Block Reference** as basically being a signal that describe
 
 ## Sources
 If you don't connect anything to a **Block Reference input port**, it will point to the **void reference** which devices can't interacted with, so it's not very useful.
+And machines can't interact with blocks in unloaded chunks either.
 
 The simple way to create a valid **Block Reference** is using a ![](item/port_bri.png)**Block Access Socket**. It is placed on the side of a block like [Redstone Sockets](Signal-Transmission#conversion-fromto-vanilla-redstone) are and outputs a constant Block Reference pointing to exactly that block accessed from that side.
 
@@ -16,3 +17,16 @@ The region in which blocks can be selected is defined by ![](item/frame.png)**3D
 ![](img/frame.png)
 
 The coordinate value for each axis must be in range **0 <= x < size**, otherwise the block selector will output the **void reference**. By default the axes are aligned with the minecraft world coordinate system but you can mirror each axis using the **+/-** buttons on the block and combined with swapping input wires you can effectively re-orient the coordinate system to any possible configuration.
+
+## Operators
+- ![](item/splitter_b.png) **Block Reference Splitter**: Creates 4 exact copies of the incoming **Block Reference**. This lets you use the same Block Reference in multiple devices.
+- ![](item/multiplexer.png) **Block Reference Multiplexer**: Chooses one of the 4 incoming **Block Reference**s as output based on a numeric signal. This lets you dynamically switch which block a device is connected to.
+- ![](item/delay_b.png) **Block Reference Delay Line**: Contains 4 tunnels that each delay a **Block Reference** by one tick. Delaying Block References is useful if you have a rapidly changing source (`3D Block Selector` or `Block Reference Multiplexer`) and need to adjust timing between source and consumer device.
+
+## Consumers
+- ![](item/port_bro.png) **Block Mirror Socket**: Mirrors **inventory** and **fluid storage** of the block face the connected **Block Reference** is pointing to. So if a machine for example tries to pull items out of the socket, it will actually extract from the linked block.
+- ![](item/comparator.png) **clocked Comparator**: Reads different properties of the block the connected **Block Reference** is pointing to as numeric value. The property read (stored items/fluid/energy, block hardness, ...) depends on the applied augment, without augment it will just read the vanilla comparator value. So it's basically a universal block sensor.
+- ![](item/fluid_translocator.png) **controlled Fluid Translocator**: Moves fluid from one block to another, either directly as fluid block or as tank content. The blocks to interact with are provided as **Block References**. In other words, this is pump.
+- ![](item/item_translocator.png) **controlled Item Translocator**: Moves items from one block's inventory to another which are again provided as **Block References**. The machine can also transfer between individual specified inventory slots.
+- ![](item/breaker.png) **controlled Block Breaker**: Breaks the block the connected **Block Reference** is pointing to, collecting harvested items into an adjacent inventory. When combined with the **3D Block Selector** (and some control circuitry) you can also use this to quarry out large areas of blocks or build automated farms.
+- ![](item/placer.png) **controlled Item User**: Can perform block placement and other right-click interactions with the block the connected **Block Reference** is pointing to. Very useful for automated farms or 3D-printing buildings or whatever you can think of. It offers you precise enough control over the placement that it can even do things like connecting wires between device ports automatically.
