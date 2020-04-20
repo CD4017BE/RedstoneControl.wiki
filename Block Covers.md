@@ -9,6 +9,6 @@ When covered, the device's block will mimic some block properties of its cover. 
 
 ## Sockets
 ![](item/port_rsi.png) ![](item/port_rso.png) ![](item/port_bri.png) ![](item/port_bro.png) **Sockets** have a special placement feature:  
-If you attempt to place them against a coverable block while having the Socket in your **off-hand** it will break the block using the tool in your **main-hand**, place the Socket in place of that block facing towards the side you clicked on and apply the broken block as cover.
+If you attempt to place them against a coverable block while having the Socket in your **off-hand** it will break the block using the tool in your **main-hand**, place the Socket in place of that block, facing towards the side you clicked on and apply the broken block as cover.
 
 The cover will have exactly the state of the previous block **before** it was broken, even if it would drop a different item when harvested. However when removing the cover then it will actually drop the item that was previously collected during harvesting.
